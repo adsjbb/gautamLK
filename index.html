@@ -1,0 +1,405 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#020b10" />
+  <meta name="description" content="Gautam Jha — learning, market awareness and chart-reading education." />
+  <title>Gautam Jha | Learn. Understand. Grow.</title>
+
+  <!-- Meta Pixel Code -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '2145289762775373');
+  fbq('track', 'PageView');
+  </script>
+  <!-- End Meta Pixel Code -->
+
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #020b10;
+      --cyan: #08d5f5;
+      --purple: #873cff;
+      --text: #f4f7fa;
+      --line: rgba(127,190,207,.17);
+      --glow: rgba(0,212,255,.35);
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: #01070b;
+      color: var(--text);
+      font-family: Inter, system-ui, sans-serif;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 22px;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .page {
+      width: min(100%, 760px);
+      position: relative;
+      overflow: hidden;
+      border: 1px solid rgba(18,211,247,.8);
+      border-radius: 34px;
+      background:
+        radial-gradient(ellipse at 50% 3%,rgba(0,196,234,.09),transparent 35%),
+        var(--bg);
+      box-shadow: 0 0 24px rgba(0,197,242,.12);
+      padding: 36px 46px 28px;
+      text-align: center;
+    }
+
+    .brand {
+      position: absolute;
+      left: 25px;
+      top: 22px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 13px;
+      font-weight: 750;
+      color: #d9faff;
+    }
+
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 1px solid var(--cyan);
+      box-shadow: 0 0 12px var(--glow);
+    }
+
+    .brand-mark img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .brand-text {
+      display: flex;
+      gap: 4px;
+    }
+
+    .profile {
+      width: 176px;
+      height: 176px;
+      border-radius: 50%;
+      margin: 12px auto 23px;
+      padding: 5px;
+      border: 2px solid var(--cyan);
+      box-shadow: 0 0 12px var(--cyan), 0 0 35px var(--glow);
+      overflow: hidden;
+    }
+
+    .profile img {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .avatar-fallback {
+      height: 100%;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: #102b35;
+      color: var(--cyan);
+      font-size: 58px;
+      font-weight: 700;
+    }
+
+    h1 {
+      margin: 0 0 30px;
+      font-size: clamp(25px,5vw,36px);
+      font-weight: 800;
+      letter-spacing: .07em;
+      text-transform: uppercase;
+    }
+
+    .features {
+      max-width: 560px;
+      margin: 0 auto;
+      text-align: left;
+    }
+
+    .feature {
+      display: flex;
+      align-items: center;
+      gap: 19px;
+      min-height: 72px;
+      border-bottom: 1px solid var(--line);
+      font-size: clamp(15px,3vw,19px);
+      color: #d4dbe1;
+    }
+
+    .feature:last-child {
+      border-bottom: 0;
+    }
+
+    .emoji {
+      width: 32px;
+      text-align: center;
+      font-size: 24px;
+    }
+
+    .invite {
+      max-width: 530px;
+      margin: 29px auto 20px;
+      color: #d4dbe1;
+      font-size: 17px;
+      line-height: 1.65;
+    }
+
+    .join {
+      min-height: 68px;
+      width: 100%;
+      max-width: 560px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 999px;
+      background: linear-gradient(
+        105deg,
+        #08cfee 0%,
+        #398cfb 50%,
+        #913af7 100%
+      );
+      box-shadow: 0 0 26px rgba(0,184,255,.3);
+      font-size: clamp(17px,3vw,22px);
+      font-weight: 850;
+      transition: .2s;
+    }
+
+    .join:hover {
+      filter: brightness(1.12);
+      transform: translateY(-2px);
+    }
+
+    .quote {
+      margin: 20px auto 28px;
+      color: #c3c6ca;
+      font-family: Georgia, serif;
+      font-size: clamp(19px,4vw,25px);
+      line-height: 1.5;
+    }
+
+    .ad {
+      border: 1px solid rgba(119,204,224,.22);
+      border-radius: 17px;
+      padding: 14px 12px;
+      color: #87939d;
+      font-size: 14px;
+    }
+
+    .ad strong {
+      color: var(--cyan);
+      letter-spacing: .04em;
+    }
+
+    .ad a:hover {
+      text-decoration: underline;
+    }
+
+    .legal {
+      margin-top: 19px;
+      color: #69747d;
+      font-size: 11px;
+      line-height: 1.8;
+    }
+
+    .legal a:hover {
+      color: #dce7ed;
+    }
+
+    .legal p {
+      margin: 5px 0 0;
+    }
+
+    @media(max-width:520px) {
+      body { padding: 9px; }
+
+      .page {
+        padding: 62px 22px 22px;
+        border-radius: 28px;
+      }
+
+      .brand {
+        top: 17px;
+        left: 18px;
+      }
+
+      .profile {
+        width: 154px;
+        height: 154px;
+        margin-top: 8px;
+      }
+
+      .feature {
+        min-height: 69px;
+        gap: 12px;
+      }
+
+      .invite {
+        font-size: 15px;
+        margin-top: 24px;
+      }
+
+      .join { min-height: 62px; }
+
+      .ad { font-size: 12px; }
+
+      .legal { font-size: 10px; }
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition: none !important; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Meta Pixel NoScript -->
+  <noscript>
+    <img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=2145289762775373&ev=PageView&noscript=1"
+    alt="" />
+  </noscript>
+
+  <main class="page">
+
+    <!-- Brand Logo -->
+    <a class="brand"
+       href="https://t.me/+D-qMzEEnFtVkMmQ1"
+       aria-label="Gautam Jha Telegram link">
+
+      <span class="brand-mark">
+        <img src="profile.jpg" alt="Gautam Jha logo" />
+      </span>
+
+      <span class="brand-text">
+        <span>GAUTAM</span>
+        <span>JHA</span>
+      </span>
+
+    </a>
+
+    <section id="home" aria-labelledby="title">
+
+      <!-- Profile Photo -->
+      <div class="profile">
+        <img
+          src="profile.jpg"
+          alt="Gautam Jha"
+          onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"
+        />
+        <span class="avatar-fallback"
+              style="display:none"
+              aria-hidden="true">GJ</span>
+      </div>
+
+      <h1 id="title">Learn. Understand. Grow.</h1>
+
+      <!-- Features -->
+      <div class="features">
+
+        <div class="feature">
+          <span class="emoji">🌐</span>
+          <span>Learning &amp; Educational Sessions</span>
+        </div>
+
+        <div class="feature">
+          <span class="emoji">📊</span>
+          <span>Market Concepts &amp; Awareness</span>
+        </div>
+
+        <div class="feature">
+          <span class="emoji">💎</span>
+          <span>Chart Reading Concepts</span>
+        </div>
+
+        <div class="feature">
+          <span class="emoji">💻</span>
+          <span>Educational Case Discussions</span>
+        </div>
+
+      </div>
+
+      <p class="invite">
+        Join our learning community and grow your knowledge.
+      </p>
+
+      <!-- Telegram Join Button -->
+      <a class="join"
+         href="https://t.me/+D-qMzEEnFtVkMmQ1"
+         target="_blank"
+         rel="noopener noreferrer"
+         aria-label="Open the Gautam Jha Telegram channel">
+
+        JOIN TELEGRAM
+        <span style="margin-left:9px">↗</span>
+
+      </a>
+
+      <p class="quote" lang="hi">
+        नियत अच्छी और मेहनत सच्ची हो,
+        तो कामयाबी जरूर मिलती है।
+      </p>
+
+      <!-- JBB ADS Promotion -->
+      <div class="ad">
+        This Channel Advertise By
+
+        <a href="https://t.me/JBBADAGENCY"
+           target="_blank"
+           rel="noopener noreferrer">
+
+          <strong>JBB ADS</strong>
+
+        </a>
+      </div>
+
+      <!-- Footer -->
+      <footer class="legal">
+
+        <div>
+          <a href="#terms">Terms</a> |
+          <a href="#privacy">Privacy</a> |
+          <a href="#disclaimer">Disclaimer</a>
+        </div>
+
+        <p>
+          This page is for educational purposes only.
+          No financial advice.
+        </p>
+
+      </footer>
+
+    </section>
+  </main>
+
+</body>
+</html>
